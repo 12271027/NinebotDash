@@ -66,16 +66,42 @@ jobs:
           APK_NAME="NinebotDash-Android-${VERSION}-build${BUILD}-release.apk"
           mkdir -p dist-apk
           cp AndroidApp/app/build/outputs/apk/release/app-release.apk "dist-apk/${APK_NAME}"
-          (cd dist-apk && sha256sum "${APK_NAME}" > "${APK_NAME}.sha256" && cat "${APK_NAME}.sha256")
+          cp "dist-apk/${APK_NAME}" "dist-apk/NinebotDash-latest.apk"
+          (cd dist-apk && sha256sum "${APK_NAME}" NinebotDash-latest.apk > "${APK_NAME}.sha256" && cat "${APK_NAME}.sha256")
           echo "apk_name=${APK_NAME}" >> "$GITHUB_OUTPUT"
 
       - name: Upload APK artifact
         uses: actions/upload-artifact@v4
         with:
           name: NinebotDash-signed-apk
-          path: |
-            dist-apk/NinebotDash-Android-*-release.apk
-            dist-apk/NinebotDash-Android-*-release.apk.sha256
+          path: dist-apk/*
+
+  publish-latest:
+    needs: build-apk
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: NinebotDash-signed-apk
+          path: dist-apk
+
+      - name: Publish rolling "latest" release
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GH_REPO: ${{ github.repository }}
+          SHA_SHORT: ${{ github.sha }}
+        run: |
+          set -euo pipefail
+          ls -lh dist-apk
+          TAG=latest-main
+          if ! gh release view "$TAG" >/dev/null 2>&1; then
+            gh release create "$TAG" --prerelease --target "$SHA_SHORT" \
+              --title "最新构建（自动）" --notes "每次推送到 main 自动构建，文件名固定为 NinebotDash-latest.apk。"
+          fi
+          gh release upload "$TAG" dist-apk/* --clobber
+          gh release edit "$TAG" --notes "自动构建自提交 ${SHA_SHORT}（$(date -u '+%Y-%m-%d %H:%M UTC')）。
+          稳定直链：https://github.com/${GH_REPO}/releases/download/${TAG}/NinebotDash-latest.apk"
 
   publish-release:
     needs: build-apk
@@ -97,6 +123,6 @@ jobs:
           set -euo pipefail
           ls -lh dist-apk
           NOTES=$(printf 'NinebotDash 自建签名构建（GPL-3.0）\n\n- 签名证书：CN=NinebotDash, OU=Self-Build\n- 安装要求：Android 8.0+\n- 覆盖升级：与历史自建版本签名一致，可直接覆盖\n\n校验值见 .sha256 附件。')
-          gh release create "${GITHUB_REF_NAME}" dist-apk/*.apk dist-apk/*.sha256 \
+          gh release create "${GITHUB_REF_NAME}" dist-apk/* \
             --title "NinebotDash ${GITHUB_REF_NAME}" \
             --notes "$NOTES"
