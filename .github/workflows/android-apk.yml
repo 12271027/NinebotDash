@@ -7,7 +7,7 @@ on:
   workflow_dispatch:
 
 permissions:
-  contents: read
+  contents: write
 
 jobs:
   build-apk:
@@ -76,3 +76,27 @@ jobs:
           path: |
             dist-apk/NinebotDash-Android-*-release.apk
             dist-apk/NinebotDash-Android-*-release.apk.sha256
+
+  publish-release:
+    needs: build-apk
+    if: startsWith(github.ref, 'refs/tags/v')
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Download built APK
+        uses: actions/download-artifact@v4
+        with:
+          name: NinebotDash-signed-apk
+          path: dist-apk
+
+      - name: Create GitHub Release
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set -euo pipefail
+          ls -lh dist-apk
+          NOTES=$(printf 'NinebotDash 自建签名构建（GPL-3.0）\n\n- 签名证书：CN=NinebotDash, OU=Self-Build\n- 安装要求：Android 8.0+\n- 覆盖升级：与历史自建版本签名一致，可直接覆盖\n\n校验值见 .sha256 附件。')
+          gh release create "${GITHUB_REF_NAME}" dist-apk/*.apk dist-apk/*.sha256 \
+            --title "NinebotDash ${GITHUB_REF_NAME}" \
+            --notes "$NOTES"
