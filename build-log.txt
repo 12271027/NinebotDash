@@ -1,0 +1,214 @@
+
+Welcome to Gradle 8.10.2!
+
+Here are the highlights of this release:
+ - Support for Java 23
+ - Faster configuration cache
+ - Better configuration cache reports
+
+For more details see https://docs.gradle.org/8.10.2/release-notes.html
+
+To honour the JVM settings for this build a single-use Daemon process will be forked. For more on this, please refer to https://docs.gradle.org/8.10.2/userguide/gradle_daemon.html#sec:disabling_the_daemon in the Gradle documentation.
+Daemon will be stopped at the end of the build 
+Checking the license for package Android SDK Build-Tools 34 in E:\tools\android-sdk\licenses
+License for package Android SDK Build-Tools 34 accepted.
+Preparing "Install Android SDK Build-Tools 34 v.34.0.0".
+"Install Android SDK Build-Tools 34 v.34.0.0" ready.
+Installing Android SDK Build-Tools 34 in E:\tools\android-sdk\build-tools\34.0.0
+"Install Android SDK Build-Tools 34 v.34.0.0" complete.
+"Install Android SDK Build-Tools 34 v.34.0.0" finished.
+> Task :core:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :core:processResources NO-SOURCE
+> Task :app:buildKotlinToolingMetadata
+> Task :app:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :app:preBuild UP-TO-DATE
+> Task :app:preReleaseBuild UP-TO-DATE
+> Task :app:generateReleaseBuildConfig
+
+> Task :syncThemes
+[sync_themes] asset Sources\NinebotDashCore\Resources\BigFish\bf2_ahoge.png -> AndroidApp\app\src\main\assets\themes\bigfish\bf2_ahoge.png
+[sync_themes] asset Sources\NinebotDashCore\Resources\BigFish\bf2_body.png -> AndroidApp\app\src\main\assets\themes\bigfish\bf2_body.png
+[sync_themes] asset Sources\NinebotDashCore\Resources\BigFish\bf2_fin_l.png -> AndroidApp\app\src\main\assets\themes\bigfish\bf2_fin_l.png
+[sync_themes] asset Sources\NinebotDashCore\Resources\BigFish\bf2_fin_r.png -> AndroidApp\app\src\main\assets\themes\bigfish\bf2_fin_r.png
+[sync_themes] asset Sources\NinebotDashCore\Resources\BigFish\bf2_hair_back.png -> AndroidApp\app\src\main\assets\themes\bigfish\bf2_hair_back.png
+[sync_themes] asset Sources\NinebotDashCore\Resources\BigFish\bf2_head_closed.png -> AndroidApp\app\src\main\assets\themes\bigfish\bf2_head_closed.png
+[sync_themes] asset Sources\NinebotDashCore\Resources\BigFish\bf2_head_half.png -> AndroidApp\app\src\main\assets\themes\bigfish\bf2_head_half.png
+[sync_themes] asset Sources\NinebotDashCore\Resources\BigFish\bf2_head_happy.png -> AndroidApp\app\src\main\assets\themes\bigfish\bf2_head_happy.png
+[sync_themes] asset Sources\NinebotDashCore\Resources\BigFish\bf2_head_open.png -> AndroidApp\app\src\main\assets\themes\bigfish\bf2_head_open.png
+[sync_themes] asset Sources\NinebotDashCore\Resources\BigFish\bf2_tail.png -> AndroidApp\app\src\main\assets\themes\bigfish\bf2_tail.png
+[sync_themes] asset Sources\NinebotDashCore\Resources\BigFish\bf3_ahoge.png -> AndroidApp\app\src\main\assets\themes\bigfish\bf3_ahoge.png
+[sync_themes] asset Sources\NinebotDashCore\Resources\BigFish\bf3_body.png -> AndroidApp\app\src\main\assets\themes\bigfish\bf3_body.png
+[sync_themes] asset Sources\NinebotDashCore\Resources\BigFish\bf3_fin_l.png -> AndroidApp\app\src\main\assets\themes\bigfish\bf3_fin_l.png
+[sync_themes] asset Sources\NinebotDashCore\Resources\BigFish\bf3_fin_r.png -> AndroidApp\app\src\main\assets\themes\bigfish\bf3_fin_r.png
+[sync_themes] asset Sources\NinebotDashCore\Resources\BigFish\bf3_hair_back.png -> AndroidApp\app\src\main\assets\themes\bigfish\bf3_hair_back.png
+[sync_themes] asset Sources\NinebotDashCore\Resources\BigFish\bf3_head_closed.png -> AndroidApp\app\src\main\assets\themes\bigfish\bf3_head_closed.png
+[sync_themes] asset Sources\NinebotDashCore\Resources\BigFish\bf3_head_half.png -> AndroidApp\app\src\main\assets\themes\bigfish\bf3_head_half.png
+[sync_themes] asset Sources\NinebotDashCore\Resources\BigFish\bf3_head_open.png -> AndroidApp\app\src\main\assets\themes\bigfish\bf3_head_open.png
+[sync_themes] asset Sources\NinebotDashCore\Resources\BigFish\bf3_head_serene.png -> AndroidApp\app\src\main\assets\themes\bigfish\bf3_head_serene.png
+[sync_themes] asset Sources\NinebotDashCore\Resources\BigFish\bf3_scepter.png -> AndroidApp\app\src\main\assets\themes\bigfish\bf3_scepter.png
+[sync_themes] asset Sources\NinebotDashCore\Resources\BigFish\bf3_tail.png -> AndroidApp\app\src\main\assets\themes\bigfish\bf3_tail.png
+[sync_themes] asset Sources\NinebotDashCore\Resources\BigFish\bigfish_ahoge.png -> AndroidApp\app\src\main\assets\themes\bigfish\bigfish_ahoge.png
+[sync_themes] asset Sources\NinebotDashCore\Resources\BigFish\bigfish_arm_wave.png -> AndroidApp\app\src\main\assets\themes\bigfish\bigfish_arm_wave.png
+[sync_themes] asset Sources\NinebotDashCore\Resources\BigFish\bigfish_body.png -> AndroidApp\app\src\main\assets\themes\bigfish\bigfish_body.png
+[sync_themes] asset Sources\NinebotDashCore\Resources\BigFish\bigfish_fin_l.png -> AndroidApp\app\src\main\assets\themes\bigfish\bigfish_fin_l.png
+[sync_themes] asset Sources\NinebotDashCore\Resources\BigFish\bigfish_fin_r.png -> AndroidApp\app\src\main\assets\themes\bigfish\bigfish_fin_r.png
+[sync_themes] asset Sources\NinebotDashCore\Resources\BigFish\bigfish_hair_back.png -> AndroidApp\app\src\main\assets\themes\bigfish\bigfish_hair_back.png
+[sync_themes] asset Sources\NinebotDashCore\Resources\BigFish\bigfish_head_closed.png -> AndroidApp\app\src\main\assets\themes\bigfish\bigfish_head_closed.png
+[sync_themes] asset Sources\NinebotDashCore\Resources\BigFish\bigfish_head_half.png -> AndroidApp\app\src\main\assets\themes\bigfish\bigfish_head_half.png
+[sync_themes] asset Sources\NinebotDashCore\Resources\BigFish\bigfish_head_happy.png -> AndroidApp\app\src\main\assets\themes\bigfish\bigfish_head_happy.png
+[sync_themes] asset Sources\NinebotDashCore\Resources\BigFish\bigfish_head_open.png -> AndroidApp\app\src\main\assets\themes\bigfish\bigfish_head_open.png
+[sync_themes] asset Sources\NinebotDashCore\Resources\BigFish\bigfish_tail.png -> AndroidApp\app\src\main\assets\themes\bigfish\bigfish_tail.png
+[sync_themes] asset Sources\NinebotDashCore\Resources\BigFish\logo_deepseek.png -> AndroidApp\app\src\main\assets\themes\bigfish\logo_deepseek.png
+[sync_themes] asset Sources\NinebotDashCore\Resources\ClaudeNoble\claude_body.png -> AndroidApp\app\src\main\assets\themes\claudenoble\claude_body.png
+[sync_themes] asset Sources\NinebotDashCore\Resources\ClaudeNoble\claude_hair_back.png -> AndroidApp\app\src\main\assets\themes\claudenoble\claude_hair_back.png
+[sync_themes] asset Sources\NinebotDashCore\Resources\ClaudeNoble\claude_head_closed.png -> AndroidApp\app\src\main\assets\themes\claudenoble\claude_head_closed.png
+[sync_themes] asset Sources\NinebotDashCore\Resources\ClaudeNoble\claude_head_half.png -> AndroidApp\app\src\main\assets\themes\claudenoble\claude_head_half.png
+[sync_themes] asset Sources\NinebotDashCore\Resources\ClaudeNoble\claude_head_open.png -> AndroidApp\app\src\main\assets\themes\claudenoble\claude_head_open.png
+[sync_themes] asset Sources\NinebotDashCore\Resources\ClaudeNoble\claude_head_tsun.png -> AndroidApp\app\src\main\assets\themes\claudenoble\claude_head_tsun.png
+[sync_themes] asset Sources\NinebotDashCore\Resources\ClaudeNoble\claude_tassels.png -> AndroidApp\app\src\main\assets\themes\claudenoble\claude_tassels.png
+[sync_themes] asset Sources\NinebotDashCore\Resources\ClaudeNoble\cn2_body.png -> AndroidApp\app\src\main\assets\themes\claudenoble\cn2_body.png
+[sync_themes] asset Sources\NinebotDashCore\Resources\ClaudeNoble\cn2_hair_back.png -> AndroidApp\app\src\main\assets\themes\claudenoble\cn2_hair_back.png
+[sync_themes] asset Sources\NinebotDashCore\Resources\ClaudeNoble\cn2_head_closed.png -> AndroidApp\app\src\main\assets\themes\claudenoble\cn2_head_closed.png
+[sync_themes] asset Sources\NinebotDashCore\Resources\ClaudeNoble\cn2_head_half.png -> AndroidApp\app\src\main\assets\themes\claudenoble\cn2_head_half.png
+[sync_themes] asset Sources\NinebotDashCore\Resources\ClaudeNoble\cn2_head_open.png -> AndroidApp\app\src\main\assets\themes\claudenoble\cn2_head_open.png
+[sync_themes] asset Sources\NinebotDashCore\Resources\ClaudeNoble\cn2_head_tsun.png -> AndroidApp\app\src\main\assets\themes\claudenoble\cn2_head_tsun.png
+[sync_themes] asset Sources\NinebotDashCore\Resources\ClaudeNoble\cn2_tassels.png -> AndroidApp\app\src\main\assets\themes\claudenoble\cn2_tassels.png
+[sync_themes] asset Sources\NinebotDashCore\Resources\ClaudeNoble\cn2_tome.png -> AndroidApp\app\src\main\assets\themes\claudenoble\cn2_tome.png
+[sync_themes] asset Sources\NinebotDashCore\Resources\ClaudeNoble\cn3_body.png -> AndroidApp\app\src\main\assets\themes\claudenoble\cn3_body.png
+[sync_themes] asset Sources\NinebotDashCore\Resources\ClaudeNoble\cn3_hair_back.png -> AndroidApp\app\src\main\assets\themes\claudenoble\cn3_hair_back.png
+[sync_themes] asset Sources\NinebotDashCore\Resources\ClaudeNoble\cn3_head_closed.png -> AndroidApp\app\src\main\assets\themes\claudenoble\cn3_head_closed.png
+[sync_themes] asset Sources\NinebotDashCore\Resources\ClaudeNoble\cn3_head_half.png -> AndroidApp\app\src\main\assets\themes\claudenoble\cn3_head_half.png
+[sync_themes] asset Sources\NinebotDashCore\Resources\ClaudeNoble\cn3_head_open.png -> AndroidApp\app\src\main\assets\themes\claudenoble\cn3_head_open.png
+[sync_themes] asset Sources\NinebotDashCore\Resources\ClaudeNoble\cn3_head_serene.png -> AndroidApp\app\src\main\assets\themes\claudenoble\cn3_head_serene.png
+[sync_themes] asset Sources\NinebotDashCore\Resources\ClaudeNoble\cn3_scepter.png -> AndroidApp\app\src\main\assets\themes\claudenoble\cn3_scepter.png
+[sync_themes] asset Sources\NinebotDashCore\Resources\ClaudeNoble\cn3_tassels.png -> AndroidApp\app\src\main\assets\themes\claudenoble\cn3_tassels.png
+[sync_themes] asset Sources\NinebotDashCore\Resources\ClaudeNoble\logo_claude.png -> AndroidApp\app\src\main\assets\themes\claudenoble\logo_claude.png
+[sync_themes] asset Sources\NinebotDashCore\Resources\Firefly\firefly_body.png -> AndroidApp\app\src\main\assets\themes\firefly\firefly_body.png
+[sync_themes] asset Sources\NinebotDashCore\Resources\Firefly\firefly_hair_back.png -> AndroidApp\app\src\main\assets\themes\firefly\firefly_hair_back.png
+[sync_themes] asset Sources\NinebotDashCore\Resources\Firefly\firefly_head_closed.png -> AndroidApp\app\src\main\assets\themes\firefly\firefly_head_closed.png
+[sync_themes] asset Sources\NinebotDashCore\Resources\Firefly\firefly_head_half.png -> AndroidApp\app\src\main\assets\themes\firefly\firefly_head_half.png
+[sync_themes] asset Sources\NinebotDashCore\Resources\Firefly\firefly_head_open.png -> AndroidApp\app\src\main\assets\themes\firefly\firefly_head_open.png
+[sync_themes] asset Sources\NinebotDashCore\Resources\Firefly\firefly_hsr_logo.png -> AndroidApp\app\src\main\assets\themes\firefly\firefly_hsr_logo.png
+[sync_themes] asset Sources\NinebotDashCore\Resources\Firefly\firefly_sam_core.png -> AndroidApp\app\src\main\assets\themes\firefly\firefly_sam_core.png
+[sync_themes] asset Sources\NinebotDashCore\Resources\Firefly\firefly_sam_wing_l.png -> AndroidApp\app\src\main\assets\themes\firefly\firefly_sam_wing_l.png
+[sync_themes] asset Sources\NinebotDashCore\Resources\Firefly\firefly_sam_wing_r.png -> AndroidApp\app\src\main\assets\themes\firefly\firefly_sam_wing_r.png
+[sync_themes] asset Sources\NinebotDashCore\Resources\Hajimiao\hajimiao_body.png -> AndroidApp\app\src\main\assets\themes\hajimiao\hajimiao_body.png
+[sync_themes] asset Sources\NinebotDashCore\Resources\Hajimiao\hajimiao_bubble.png -> AndroidApp\app\src\main\assets\themes\hajimiao\hajimiao_bubble.png
+[sync_themes] asset Sources\NinebotDashCore\Resources\Hajimiao\hajimiao_ear_l.png -> AndroidApp\app\src\main\assets\themes\hajimiao\hajimiao_ear_l.png
+[sync_themes] asset Sources\NinebotDashCore\Resources\Hajimiao\hajimiao_hair_back.png -> AndroidApp\app\src\main\assets\themes\hajimiao\hajimiao_hair_back.png
+[sync_themes] asset Sources\NinebotDashCore\Resources\Hajimiao\hajimiao_head_closed.png -> AndroidApp\app\src\main\assets\themes\hajimiao\hajimiao_head_closed.png
+[sync_themes] asset Sources\NinebotDashCore\Resources\Hajimiao\hajimiao_head_half.png -> AndroidApp\app\src\main\assets\themes\hajimiao\hajimiao_head_half.png
+[sync_themes] asset Sources\NinebotDashCore\Resources\Hajimiao\hajimiao_head_open.png -> AndroidApp\app\src\main\assets\themes\hajimiao\hajimiao_head_open.png
+[sync_themes] asset Sources\NinebotDashCore\Resources\Hajimiao\hajimiao_head_wink.png -> AndroidApp\app\src\main\assets\themes\hajimiao\hajimiao_head_wink.png
+[sync_themes] asset Sources\NinebotDashCore\Resources\Hajimiao\hajimiao_paws.png -> AndroidApp\app\src\main\assets\themes\hajimiao\hajimiao_paws.png
+[sync_themes] asset Sources\NinebotDashCore\Resources\Hajimiao\hajimiao_tail.png -> AndroidApp\app\src\main\assets\themes\hajimiao\hajimiao_tail.png
+[sync_themes] asset Sources\NinebotDashCore\Resources\Hajimiao\hm2_body.png -> AndroidApp\app\src\main\assets\themes\hajimiao\hm2_body.png
+[sync_themes] asset Sources\NinebotDashCore\Resources\Hajimiao\hm2_ear_l.png -> AndroidApp\app\src\main\assets\themes\hajimiao\hm2_ear_l.png
+[sync_themes] asset Sources\NinebotDashCore\Resources\Hajimiao\hm2_hair_back.png -> AndroidApp\app\src\main\assets\themes\hajimiao\hm2_hair_back.png
+[sync_themes] asset Sources\NinebotDashCore\Resources\Hajimiao\hm2_head_closed.png -> AndroidApp\app\src\main\assets\themes\hajimiao\hm2_head_closed.png
+[sync_themes] asset Sources\NinebotDashCore\Resources\Hajimiao\hm2_head_half.png -> AndroidApp\app\src\main\assets\themes\hajimiao\hm2_head_half.png
+[sync_themes] asset Sources\NinebotDashCore\Resources\Hajimiao\hm2_head_open.png -> AndroidApp\app\src\main\assets\themes\hajimiao\hm2_head_open.png
+[sync_themes] asset Sources\NinebotDashCore\Resources\Hajimiao\hm2_head_wink.png -> AndroidApp\app\src\main\assets\themes\hajimiao\hm2_head_wink.png
+[sync_themes] asset Sources\NinebotDashCore\Resources\Hajimiao\hm2_star_l.png -> AndroidApp\app\src\main\assets\themes\hajimiao\hm2_star_l.png
+[sync_themes] asset Sources\NinebotDashCore\Resources\Hajimiao\hm2_star_r.png -> AndroidApp\app\src\main\assets\themes\hajimiao\hm2_star_r.png
+[sync_themes] asset Sources\NinebotDashCore\Resources\Hajimiao\hm2_tail.png -> AndroidApp\app\src\main\assets\themes\hajimiao\hm2_tail.png
+[sync_themes] asset Sources\NinebotDashCore\Resources\Hajimiao\hm3_body.png -> AndroidApp\app\src\main\assets\themes\hajimiao\hm3_body.png
+[sync_themes] asset Sources\NinebotDashCore\Resources\Hajimiao\hm3_chains.png -> AndroidApp\app\src\main\assets\themes\hajimiao\hm3_chains.png
+[sync_themes] asset Sources\NinebotDashCore\Resources\Hajimiao\hm3_ear_l.png -> AndroidApp\app\src\main\assets\themes\hajimiao\hm3_ear_l.png
+[sync_themes] asset Sources\NinebotDashCore\Resources\Hajimiao\hm3_hair_back.png -> AndroidApp\app\src\main\assets\themes\hajimiao\hm3_hair_back.png
+[sync_themes] asset Sources\NinebotDashCore\Resources\Hajimiao\hm3_head_closed.png -> AndroidApp\app\src\main\assets\themes\hajimiao\hm3_head_closed.png
+[sync_themes] asset Sources\NinebotDashCore\Resources\Hajimiao\hm3_head_half.png -> AndroidApp\app\src\main\assets\themes\hajimiao\hm3_head_half.png
+[sync_themes] asset Sources\NinebotDashCore\Resources\Hajimiao\hm3_head_open.png -> AndroidApp\app\src\main\assets\themes\hajimiao\hm3_head_open.png
+[sync_themes] asset Sources\NinebotDashCore\Resources\Hajimiao\hm3_head_serene.png -> AndroidApp\app\src\main\assets\themes\hajimiao\hm3_head_serene.png
+[sync_themes] asset Sources\NinebotDashCore\Resources\Hajimiao\logo_gemini.png -> AndroidApp\app\src\main\assets\themes\hajimiao\logo_gemini.png
+[sync_themes] Synced 27 registered themes (15 official, 12 community): cyber, track, daylight, motosport, hyper, firefly, blade, kinetik, cockpit, navhud, warp, apex, aurorachord, puremap, gearshift, windline, orbitalpost, moon, lightdots, pocketarcade, coinop, chromaflux, studio4580012345, asuka, hajimiao, bigfish, claudenoble
+
+> Task :syncWhatsNew
+Synced What's New v1.6.7.1 (key=1.6.7.1) -> Sources\NinebotDashCore\GeneratedWhatsNew.swift & AndroidApp\core\src\main\kotlin\com\zyfzsi\ninebotdash\core\whatsnew\GeneratedWhatsNew.kt
+
+> Task :app:generateReleaseResValues
+> Task :app:checkReleaseAarMetadata
+> Task :app:mapReleaseSourceSetPaths
+> Task :app:generateReleaseResources
+> Task :app:packageReleaseResources
+> Task :app:createReleaseCompatibleScreenManifests
+> Task :app:extractDeepLinksRelease
+> Task :app:parseReleaseLocalResources
+> Task :app:processReleaseMainManifest
+> Task :app:processReleaseManifest
+> Task :app:javaPreCompileRelease
+> Task :app:extractProguardFiles
+> Task :app:mergeReleaseJniLibFolders
+> Task :core:compileKotlin
+> Task :app:mergeReleaseResources
+> Task :app:checkReleaseDuplicateClasses
+> Task :app:mergeReleaseStartupProfile
+> Task :app:mergeReleaseShaders
+> Task :app:compileReleaseShaders NO-SOURCE
+> Task :app:generateReleaseAssets
+> Task :app:mergeReleaseArtProfile
+> Task :app:syncReleaseLegalAssets
+> Task :app:mergeReleaseAssets
+> Task :app:extractReleaseVersionControlInfo
+> Task :app:collectReleaseDependencies
+> Task :app:sdkReleaseDependencyData
+> Task :app:validateSigningRelease
+> Task :app:writeReleaseAppMetadata
+> Task :app:writeReleaseSigningConfigVersions
+> Task :app:processReleaseManifestForPackage
+> Task :app:compressReleaseAssets
+> Task :app:processReleaseResources
+> Task :app:convertLinkedResourcesToProtoRelease
+
+> Task :core:compileKotlin
+w: file:///E:/NinebotDash/AndroidApp/core/src/main/kotlin/com/zyfzsi/ninebotdash/core/navigation/AmapWebServiceClient.kt:636:34 'constructor(p0: String!): URL' is deprecated. Deprecated in Java.
+w: file:///E:/NinebotDash/AndroidApp/core/src/main/kotlin/com/zyfzsi/ninebotdash/core/navigation/AmapWebServiceClient.kt:667:34 'constructor(p0: String!): URL' is deprecated. Deprecated in Java.
+w: file:///E:/NinebotDash/AndroidApp/core/src/main/kotlin/com/zyfzsi/ninebotdash/core/update/AppUpdateChecker.kt:211:13 'constructor(p0: String!): URL' is deprecated. Deprecated in Java.
+w: file:///E:/NinebotDash/AndroidApp/core/src/main/kotlin/com/zyfzsi/ninebotdash/core/update/AppUpdateChecker.kt:374:25 'constructor(p0: String!): URL' is deprecated. Deprecated in Java.
+
+> Task :core:compileJava NO-SOURCE
+> Task :core:classes UP-TO-DATE
+> Task :core:jar
+> Task :app:mergeReleaseNativeLibs
+
+> Task :app:stripReleaseDebugSymbols
+Unable to strip the following libraries, packaging them as they are: libandroidx.graphics.path.so.
+
+> Task :app:extractReleaseNativeSymbolTables
+> Task :app:mergeReleaseNativeDebugMetadata NO-SOURCE
+> Task :app:compileReleaseKotlin
+w: file:///E:/NinebotDash/AndroidApp/app/src/main/java/com/zyfzsi/ninebotdash/stream/NinebotP2pManager.kt:14:8 'class NetworkInfo : Any, Parcelable' is deprecated. Deprecated in Java.
+w: file:///E:/NinebotDash/AndroidApp/app/src/main/java/com/zyfzsi/ninebotdash/stream/NinebotP2pManager.kt:327:57 'val isConnected: Boolean' is deprecated. Deprecated in Java.
+
+> Task :app:compileReleaseJavaWithJavac
+Java compiler version 21 has deprecated support for compiling with source/target version 8.
+Try one of the following options:
+    1. [Recommended] Use Java toolchain with a lower language version
+    2. Set a higher source/target version
+    3. Use a lower version of the JDK running the build (if you're not using Java toolchain)
+For more details on how to configure these settings, see https://developer.android.com/build/jdks.
+To suppress this warning, set android.javaCompile.suppressSourceTargetDeprecationWarning=true in gradle.properties.
+警告: [options] 源值 8 已过时，将在未来发行版中删除
+警告: [options] 目标值 8 已过时，将在未来发行版中删除
+警告: [options] 要隐藏有关已过时选项的警告, 请使用 -Xlint:-options。
+3 个警告
+
+> Task :app:generateReleaseLintVitalReportModel
+> Task :app:mergeReleaseGeneratedProguardFiles
+> Task :app:processReleaseJavaRes
+> Task :app:expandReleaseArtProfileWildcards
+> Task :app:mergeReleaseJavaResource
+> Task :app:lintVitalAnalyzeRelease
+> Task :app:minifyReleaseWithR8
+> Task :app:compileReleaseArtProfile
+> Task :app:shrinkReleaseRes
+> Task :app:convertShrunkResourcesToBinaryRelease
+> Task :app:optimizeReleaseResources
+> Task :app:packageRelease
+> Task :app:createReleaseApkListingFileRedirect
+> Task :app:lintVitalReportRelease
+> Task :app:lintVitalRelease
+> Task :app:assembleRelease
+
+BUILD SUCCESSFUL in 5m 27s
+56 actionable tasks: 56 executed
